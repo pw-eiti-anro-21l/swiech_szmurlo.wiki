@@ -35,6 +35,8 @@ Do wczytywania klawiszy z klawiatury wykorzystaliśmy bibliotekę curses.
 Program można wyłączyć klikając ‘q’. Wówczas zamykany jest program i czyszczony terminal.
 
 Strukturę sterowania można włączyć albo przy pomocy komendy ros2 run (włączamy oddzielnie 2 węzły), lub przy pomocy utworzonego pliku turtle_control_launch.py. Wywołanie tego pliku skutkuje włączeniem obu węzłów.
+![](https://imgur.com/7Rj2jYZ)
+
 
 
 
