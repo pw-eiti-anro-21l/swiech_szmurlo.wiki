@@ -9,6 +9,10 @@ Celem projektu było stworzenie programu do sterowania symulatorem żółwia tur
 
 **Instrukcja włączenia**
 
+Program włączamy jest poprzez polecenie `ros2 launch turtle_control turtle_control_launch.py`
+
+Klawisze używane do sterowania żółwiem można zmienić edytując plik `swiech_szmurlo/turtle_control/config/turtle_key_control_node.yaml`
+
 **Struktura projektu**
 
 Struktura projektu składa się z dwóch węzłów – węzła symulatora żółwia (turtlesim_node) oraz węzła wysyłającego sterowanie dla żółwia  (turtle_control_talker).
