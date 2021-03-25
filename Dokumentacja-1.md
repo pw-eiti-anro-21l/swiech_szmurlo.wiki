@@ -20,7 +20,7 @@ Struktura projektu składa się z dwóch węzłów – węzła symulatora żół
 
 Węzły komunikują się na temacie /turtle1/cmd_vel. Węzeł sterujący wysyła wiadomości typy geometry_msgs/Twist, które węzeł żółwia interpretuje jako zmianę wartości zadanej prędkości. 
 
-![lab1](https://user-images.githubusercontent.com/80161486/112466196-ddf58300-8d65-11eb-8223-53704171b2d3.jpg)
+![rqtgraph](https://user-images.githubusercontent.com/80161486/112504709-55d6a400-8d8c-11eb-8b36-8777bd9e8f35.png)
 
 Wiadomości na temacie są publikowane co 0.01 sekundy dzięki czemu zmiana sterowania powoduje zmianę ruchu żółwia praktycznie bez opóźnień. Przy mniejszej częstotliwości widać było opóźnienia co skutkowało tym, że zmiana sterowania wpływała na ruch żółwia dopiero po pewnym czasie.
 
