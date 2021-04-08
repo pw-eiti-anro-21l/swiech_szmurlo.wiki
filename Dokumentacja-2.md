@@ -54,4 +54,7 @@ Funkcja tworzy element drzewa xml dla stawów. Wywoływana w niej jest funkcja g
 Graf reprezentujący komunikację między węzłami:
 ![image](https://user-images.githubusercontent.com/80161486/114034447-791a4c80-987e-11eb-9c08-a897ecbb933a.png)
 
+# Uruchomienie wizualizacji:
+`ros2 launch zadanie2 joint_state_publisher.launch.py`
 
+`ros2 launch zadanie2 rviz.launch.py`
