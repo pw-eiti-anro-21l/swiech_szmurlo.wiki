@@ -58,8 +58,18 @@ Funkcja tworzy element drzewa xml dla stawów. Wywoływana w niej jest funkcja g
 Graf reprezentujący komunikację między węzłami:
 ![image](https://user-images.githubusercontent.com/80161486/114061105-57c55a80-9896-11eb-9c59-878f6cb59118.png)
 
+Węzeł joint_state_publisher_gui publikuje wartości translacji poszczególnych stawów na temacie /joint_states. Wartość publikowanych przesunięć można modyfikować w okienku joint_state_publisher.
+
+Węzeł robot_state_publisher_robot publikuje na tematach /tf i /robot description. Subscriberami wiadomości przesyłanych na temacie /robot description są węzły n_rviz2 oraz /joint_state_publisher_gui. Robot_state_publisher_robot zawiera model kinematyczny robota i rozsyła pozycje złącz na temacie /tf do Rviza.
+
 
 # Uruchomienie wizualizacji:
+Stawy ruchome:
+
 `ros2 launch zadanie2 joint_state_publisher.launch.py`
 
 `ros2 launch zadanie2 rviz.launch.py`
+
+Stawy nieruchome:
+
+`ros2 launch zadanie2 rviz_static.launch.py`
