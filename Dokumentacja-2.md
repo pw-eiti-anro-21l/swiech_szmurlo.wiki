@@ -1,11 +1,13 @@
-Sprawozdanie z Laboratorium 2
+# Sprawozdanie z Laboratorium 2
 Anatomia Robotów
 Piotr Szmurło
 Maciej Święch
 6.04.2021
 
 Celem zadania 2 było modelowanie i wizualizacja manipulatora.
-Schemat manipulatora:
+Wizualizacja manipulatora:
+
+![image](https://user-images.githubusercontent.com/80161486/114034283-54be7000-987e-11eb-916f-966e1c0d16f5.png)
 
 **Działanie programu**
 Działanie programu jest zdefiniowane w pliku dh_transformation.py.
@@ -49,5 +51,7 @@ Funkcja tworzy element drzewa xml dla łączników. Wywoływana w niej jest funk
 create_xml_joint()
 Funkcja tworzy element drzewa xml dla stawów. Wywoływana w niej jest funkcja get_parameters() dla konkretnego stawu. Wartości tych parametrów są następnie zapisywane drzewa xml.
 
+Graf reprezentujący komunikację między węzłami:
+![image](https://user-images.githubusercontent.com/80161486/114034447-791a4c80-987e-11eb-9c08-a897ecbb933a.png)
 
 
