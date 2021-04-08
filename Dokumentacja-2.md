@@ -21,9 +21,11 @@ Korzystając z biblioteki etree dla języka python, generujemy element drzewa xm
 
 **Funkcje programu**
 
-get_parameters()
+`get_parameters()`
 Funkcja pobiera dane o danym członie (stawie, łączniku) z pliku params_server.json. Plik ten jest serwerem parametrów dla członów. Zawiera następujące dane o członach:
+
 **Łączniki:**
+
 - nazwa łącznika
 - masa
 - parametry inercji
@@ -31,7 +33,9 @@ Funkcja pobiera dane o danym członie (stawie, łączniku) z pliku params_server
 - nazwa materiału
 - kolor
 - parametry kolizji
+
 **Stawy:**
+
 - nazwa stawu
 - typ stawu
 - dziecko
@@ -39,16 +43,16 @@ Funkcja pobiera dane o danym członie (stawie, łączniku) z pliku params_server
 - oś obrotu
 - parametry ograniczeń
 
-get_xyz_rpy()
+`get_xyz_rpy()`
 Funkcja pobiera parametry DH manipulatora, które zdefiniowane są w pliku dh_params.json. Na ich podstawie, korzystając z biblioteki transformations dla języka python wyznaczamy parametry roll, pitch, yaw oraz przesunięcia x, y, z pomiędzy kolejnymi członami.
 
-create_xml_link()
+`create_xml_link()`
 Funkcja tworzy element drzewa xml dla łączników. Wywoływana w niej jest funkcja get_parameters() dla konkretnego łącznika. Wartości tych parametrów są następnie zapisywane drzewa xml.
 
-create_xml_link()
+`create_xml_link()`
 Funkcja tworzy element drzewa xml dla łączników. Wywoływana w niej jest funkcja get_parameters() dla konkretnego łącznika. Wartości tych parametrów są następnie zapisywane drzewa xml.
 
-create_xml_joint()
+`create_xml_joint()`
 Funkcja tworzy element drzewa xml dla stawów. Wywoływana w niej jest funkcja get_parameters() dla konkretnego stawu. Wartości tych parametrów są następnie zapisywane drzewa xml.
 
 Graf reprezentujący komunikację między węzłami:
