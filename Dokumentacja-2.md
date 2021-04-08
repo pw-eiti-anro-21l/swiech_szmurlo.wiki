@@ -52,7 +52,8 @@ create_xml_joint()
 Funkcja tworzy element drzewa xml dla stawów. Wywoływana w niej jest funkcja get_parameters() dla konkretnego stawu. Wartości tych parametrów są następnie zapisywane drzewa xml.
 
 Graf reprezentujący komunikację między węzłami:
-![image](https://user-images.githubusercontent.com/80161486/114034447-791a4c80-987e-11eb-9c08-a897ecbb933a.png)
+![image](https://user-images.githubusercontent.com/80161486/114061105-57c55a80-9896-11eb-9c59-878f6cb59118.png)
+
 
 # Uruchomienie wizualizacji:
 `ros2 launch zadanie2 joint_state_publisher.launch.py`
