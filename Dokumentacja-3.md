@@ -5,6 +5,7 @@ Autorzy: Maciej Święch, Piotr Szmurło 25.04.2021
 
 **Cel projektu**
 
+Celem projektu było stworzenie dwóch węzłów rozwiązujących proste zadanie kinematyki dla naszego manipulatora. 
 
 **Instrukcja**
 
