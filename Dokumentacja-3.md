@@ -18,7 +18,7 @@ Za pomocą komendy ros2 launch zadanie3 zadanie3.launch.py uruchamiamy węzły r
 
 Węzeł nonkdl_dkin:
 
-Węzeł ten subskrybuje wiadomości wysyłane na temacie /joint_states przez węzeł joint_state_publisher_gui. Po otrzymaniu wiadomości na tym temacie wywoływana jest funkcja listener callback. Wewnątrz tej funkcji zawarta jest logika wyznaczająca nowe położenia końcówki robota. Po otrzymaniu wiadomości wyznaczana jest pozycja końcówki robota na podstawie tabeli DH i przesunięć stawów zadanych przez joint_state_publisher. Nowa pozycja (parametry położenia x, y, z końcówki robota w przestrzeni oraz orientacja wyrażona za pomocą kwaternionu) jest następnie publikowana na temacie /nonkdl_fk i subskrybowana przez węzeł rviz-a.
+Węzeł ten subskrybuje wiadomości wysyłane na temacie /joint_states przez węzeł joint_state_publisher_gui. Po otrzymaniu wiadomości na tym temacie wywoływana jest funkcja listener callback. Wewnątrz tej funkcji zawarta jest logika wyznaczająca nowe położenia końcówki robota. Po otrzymaniu wiadomości wyznaczana jest pozycja końcówki robota na podstawie tabeli DH i przesunięć stawów zadanych przez joint_state_publisher.  Na podstawie tych danych wyznaczamy macierz transformacji pomiędzy bazą a końcówką manipulatora, po czym przy użyciu funkcji z biblioteki mathutils wyznaczamy parametry położenia x, y, z oraz orientację wyrażoną za pomocą kwaternionu. Nowa pozycja jest następnie publikowana na temacie /nonkdl_fk i subskrybowana przez węzeł rviz-a.
 
 Węzeł kdl_dkin:
 
