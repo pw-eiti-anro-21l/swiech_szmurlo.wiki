@@ -14,3 +14,5 @@ Autorzy: Maciej Święch, Piotr Szmurło 25.04.2021
 ![image](https://user-images.githubusercontent.com/80161486/116008715-32667980-a616-11eb-80d5-4eafa8c34b38.png)
 
 **Wizualizacja**
+
+![image](https://user-images.githubusercontent.com/80161486/116009126-0fd56000-a618-11eb-9038-5ab1cdfb3c9c.png)
