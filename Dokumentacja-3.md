@@ -12,14 +12,14 @@ Węzeł nonkdl_dkin rozwiązywał PZK korzystając z przekształceń tabeli DH d
 Węzeł kdl_dkin rozwiązywał PZK korzystając z biblioteki KDL ?????
 
 **Instrukcja**
-
+Za pomocą komendy ros2 launch zadanie3 zadanie3.launch.py uruchamiamy węzły robot_state_publisher, rviz2 oraz joint_state_publisher_gui. Następnie za pomocą komendy ros2 launch zadanie3 fk.launch.py uruchamiamy węzły nonkdl_dkin oraz kdl_dkin, rozwiązujące proste zadanie kinematyki. Położeniem końcówki robota możemy sterować za pomocą suwaków w GUI węzła joint state publisher.
 
 **Struktura projektu**
 
 ![image](https://user-images.githubusercontent.com/80161486/116008715-32667980-a616-11eb-80d5-4eafa8c34b38.png)
 
 **Działanie programu**
-W pliku zadanie3.launch.py uruchamiamy węzły robot_state_publisher, rviz, 
+
 
 
 **Wizualizacja**
