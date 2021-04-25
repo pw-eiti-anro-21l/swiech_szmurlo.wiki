@@ -31,4 +31,4 @@ Węzeł rozwiązywał PZK korzystając z biblioteki KDL. Węzeł przy uruchomien
 ![image](https://user-images.githubusercontent.com/80161486/116009126-0fd56000-a618-11eb-9038-5ab1cdfb3c9c.png)
 
 Na powyższym rysunku widać, że pozycje końcówki robota wyznaczone przez węzły kdl_dkin i nonkdl_dkin pokrywają się z położeniem końcówki oryginalnego modelu robota. Zgodna jest także orientacja wszystkich układów.
-W celu rozróżnienia poszczególnych układów nadaliśmy różne grubości wektorom osi układów.
+W celu rozróżnienia poszczególnych układów nadaliśmy różne grubości i długości wektorom osi układów. Wektory o największych średnicach odpowiadają układowi wyznaczonemu przez węzeł nonkdl_dkin, wektory o mniejszych średnicach odpowiadają układowi wyznaczonemu przez węzeł kdl_dkin, zaś wektory o najmniejszych średnicach odpowiadają układowi związanemu z oryginalnym modelem robota.
