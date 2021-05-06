@@ -8,7 +8,7 @@ Autorzy: Maciej Święch, Piotr Szmurło 25.04.2021
 Celem projektu było stworzenie dwóch węzłów rozwiązujących proste zadanie kinematyki dla naszego manipulatora - jeden z użyciem biblioteki KDL, drugi bez.
 
 **Instrukcja**
-Za pomocą komendy` ros2 launch zadanie3 zadanie3.launch.py` uruchamiamy węzły robot_state_publisher, rviz2 oraz joint_state_publisher_gui. Następnie za pomocą komendy r`os2 launch zadanie3 fk.launch.py` uruchamiamy węzły nonkdl_dkin oraz kdl_dkin, rozwiązujące proste zadanie kinematyki. Położeniem końcówki robota możemy sterować za pomocą suwaków w GUI węzła joint state publisher.
+Za pomocą komendy` ros2 launch zadanie3 zadanie3.launch.py` uruchamiamy węzły robot_state_publisher, rviz2 oraz joint_state_publisher_gui. Następnie za pomocą komendy `ros2 launch zadanie3 fk.launch.py` uruchamiamy węzły nonkdl_dkin oraz kdl_dkin, rozwiązujące proste zadanie kinematyki. Położeniem końcówki robota możemy sterować za pomocą suwaków w GUI węzła joint state publisher.
 
 **Struktura projektu**
 
