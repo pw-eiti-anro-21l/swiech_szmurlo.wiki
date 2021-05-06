@@ -104,4 +104,6 @@ Dodatkowo: wolniejsze narastanie prędkości (0.3czas całkowity ruchu, w poprze
 
 ![przbiegstawuT3](https://user-images.githubusercontent.com/80161486/117284283-f4afef00-ae66-11eb-9d29-790e6f04260a.png)
 
+![kwaternion trapez](https://user-images.githubusercontent.com/80161486/117349961-4890f700-aeac-11eb-93f8-1658292bee30.png)
 
+![kwaternion liniowy](https://user-images.githubusercontent.com/80161486/117349966-49c22400-aeac-11eb-97f5-1ecff15691dd.png)
