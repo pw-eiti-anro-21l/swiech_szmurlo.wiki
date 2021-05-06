@@ -9,10 +9,60 @@ Celem projektu była interpolacja ruchu robota na podstawie zadanych położeń 
 
 **Instrukcja**
 
+
 **Struktura projektu**
-
-
+  
 **Działanie programu**
+**Część pierwsza:**
+Struktura programu składa się z węzła jcmd oraz wezła jint, które komunikują się w strukturze klient - serwer. Struktura przesyłanych informacji jest następująca:
+
+`float64 position_joint1
+float64 position_joint2
+float64 position_joint3
+float64 interpolation_time
+string method
+---
+string server_feedback
+`
+Klient wysyła do serwera zadane współrzędne pozycji końcowej końcówki, czas oraz metodę interpolacji. W odpowiedzi na rozkaz, serwer jint interpoluje ruch końcówki manipulatora i publikuje jej położenie na temacie. Po zakończonej interpolacji serwer wysyła wiadomość do klienta informującą o zakończeniu działania.
+
+**Interpolacja liniowa**
+Zgodnie z poleceniem, w wersji podstawowej stosowaliśmy interpolację liniową. Przebieg prędkości końcówki robota był stały na całej długości trwania ruchu.
+**Interpolacja trapezowa**
+W wersji rozszerzonej stosowaliśmy interpolację trapezową. W wyniku przeprowadzonych testów wybraliśmy następujące parametry przebiegu prędkości końcówki.
+1. Czas w którym prędkości końcówki rośnie liniowo: od początku do 0.2 czasu trwania ruchu.
+2. Czas w którym prędkości końcówki jest stała: od 0.2 do 0.8 czasu trwania ruchu.
+3. Czas w którym prędkości końcówki maleje liniowo: od 0.8 czasu trwania ruchu do końca.
+
+Dla takich czasów narastania i opadania udało się uzyskać gładkie przebiegi położenie końcówki od czasu. Dzięki zastosowaniu interpolacji trapezowej ruch manipulatora jest zdecydowanie płynniejszy niż w przypadku interpolacji liniowej.
+
+**Część druga:**
+
+Struktura programu składa się z węzła ocmd oraz wezła oint, które komunikują się w strukturze klient - serwer. Struktura przesyłanych informacji jest następująca:
+
+`float64 x_goal
+float64 y_goal
+float64 z_goal
+float64 roll_goal
+float64 pitch_goal
+float64 yaw_goal
+float64 interpolation_time
+string method
+string version
+---
+string server_feedback
+`
+Klient wysyła do serwera zadane współrzędne pozycji oraz orientacji końcowej końcówki, czas oraz metodę interpolacji oraz wersję zadania (podstawową/rozszerzoną). W odpowiedzi na rozkaz, serwer jint interpoluje ruch układu i publikuje jej położenie na temacie. Po zakończonej interpolacji serwer wysyła wiadomość do klienta informującą o zakończeniu działania.
+
+**Interpolacja liniowa**
+Zgodnie z poleceniem, w wersji podstawowej stosowaliśmy interpolację liniową. Przebieg prędkości końcówki robota był stały na całej długości trwania ruchu.
+**Interpolacja trapezowa**
+W wersji rozszerzonej stosowaliśmy interpolację trapezową. W wyniku przeprowadzonych testów wybraliśmy następujące parametry przebiegu prędkości końcówki.
+1. Czas w którym prędkości końcówki rośnie liniowo: od początku do 0.2 czasu trwania ruchu.
+2. Czas w którym prędkości końcówki jest stała: od 0.2 do 0.8 czasu trwania ruchu.
+3. Czas w którym prędkości końcówki maleje liniowo: od 0.8 czasu trwania ruchu do końca.
+
+Dla takich czasów narastania i opadania udało się uzyskać gładkie przebiegi położenie końcówki od czasu. Dzięki zastosowaniu interpolacji trapezowej ruch manipulatora jest zdecydowanie płynniejszy niż w przypadku interpolacji liniowej.
 
 
 **Testy**
