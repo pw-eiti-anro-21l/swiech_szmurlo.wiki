@@ -1,5 +1,5 @@
 ### Laboratorium z Anatomii Robotów: dokumentacja projektu 4.
-Autorzy: Maciej Święch, Piotr Szmurło 25.04.2021
+Autorzy: Maciej Święch, Piotr Szmurło 06.05.2021
 
 ***
 
