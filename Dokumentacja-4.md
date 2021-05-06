@@ -55,14 +55,14 @@ string server_feedback
 Klient wysyła do serwera zadane współrzędne pozycji oraz orientacji końcowej końcówki, czas oraz metodę interpolacji oraz wersję zadania (podstawową/rozszerzoną). W odpowiedzi na rozkaz, serwer jint interpoluje ruch układu i publikuje jej położenie na temacie. Po zakończonej interpolacji serwer wysyła wiadomość do klienta informującą o zakończeniu działania.
 
 **Interpolacja liniowa**
-Zgodnie z poleceniem, w wersji podstawowej stosowaliśmy interpolację liniową. Przebieg prędkości liniowych i kątowych układu był stały na całej długości trwania ruchu.
+Zgodnie z poleceniem, w wersji podstawowej stosowaliśmy interpolację liniową. Przebieg prędkości końcówki robota był stały na całej długości trwania ruchu.
 **Interpolacja trapezowa**
-W wersji rozszerzonej stosowaliśmy interpolację trapezową. W wyniku przeprowadzonych testów wybraliśmy następujące parametry przebiegu prędkości układu.
-1. Czas w którym prędkości układu rośną liniowo: od początku do 0.2 czasu trwania ruchu.
-2. Czas w którym prędkości układu są stałe: od 0.2 do 0.8 czasu trwania ruchu.
-3. Czas w którym prędkości układy maleją liniowo: od 0.8 czasu trwania ruchu do końca.
+W wersji rozszerzonej stosowaliśmy interpolację trapezową. W wyniku przeprowadzonych testów wybraliśmy następujące parametry przebiegu prędkości końcówki.
+1. Czas w którym prędkości końcówki rośnie liniowo: od początku do 0.2 czasu trwania ruchu.
+2. Czas w którym prędkości końcówki jest stała: od 0.2 do 0.8 czasu trwania ruchu.
+3. Czas w którym prędkości końcówki maleje liniowo: od 0.8 czasu trwania ruchu do końca.
 
-Dla takich czasów narastania i opadania udało się uzyskać gładkie przebiegi położenia układu od czasu. Dzięki zastosowaniu interpolacji trapezowej ruch manipulatora jest zdecydowanie płynniejszy niż w przypadku interpolacji liniowej.
+Dla takich czasów narastania i opadania udało się uzyskać gładkie przebiegi położenie końcówki od czasu. Dzięki zastosowaniu interpolacji trapezowej ruch manipulatora jest zdecydowanie płynniejszy niż w przypadku interpolacji liniowej.
 
 
 **Testy**
@@ -103,6 +103,9 @@ Przebieg prędkości stawów z wykorzystaniem interpolacji trapezowej z (-0.3, -
 Dodatkowo: wolniejsze narastanie prędkości (0.3czas całkowity ruchu, w poprzednich jest to 0.2czas całkowity ruchu)
 
 ![przbiegstawuT3](https://user-images.githubusercontent.com/80161486/117284283-f4afef00-ae66-11eb-9d29-790e6f04260a.png)
+
+Druga część: układ z interpolacją translacji i obrotu
+na poniższych zdjęciach z pozycji (x, y, z, r, p, y) = (0, 0, 0, 0, 0, 0) do (5, 5, 5, 1.57, 1.57, 1.57)
 
 ![oint](https://user-images.githubusercontent.com/80161486/117350137-7bd38600-aeac-11eb-8ea4-854d51066e0e.png)
 
