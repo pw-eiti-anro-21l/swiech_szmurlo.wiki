@@ -8,12 +8,18 @@ Autorzy: Maciej Święch, Piotr Szmurło 06.05.2021
 Celem projektu była interpolacja ruchu robota na podstawie zadanych położeń stawów (część 1) oraz na podstawie zadanej pozycji w przestrzeni kartezjańskiej (część 2).
 
 **Instrukcja**
+
 **Część pierwsza**
+
 Program uruchamiamy przy pomocy komendy ros2 launch zadanie4 jint.launch.py. Włączamy tym samym plik launch, którym uruchamiane są wszystkie węzły części pierwszej oraz rviz.
+
 **Część druga**
+
 Program uruchamiamy przy pomocy komendy ros2 launch zadanie4 oint.launch.py. Włączamy tym samym plik launch, którym uruchamiane są wszytskie węzły części pierwszej oraz rviz.
 
 **Struktura projektu**
+
+![rqtzad4](https://user-images.githubusercontent.com/80161486/117352733-9e1ad300-aeaf-11eb-83ae-535b8d7ad5b5.png)
 
 
   
