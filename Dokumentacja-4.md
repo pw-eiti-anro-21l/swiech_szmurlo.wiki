@@ -16,8 +16,8 @@ Celem projektu była interpolacja ruchu robota na podstawie zadanych położeń 
 
 
 **Testy**
-![zerodorozne4](https://user-images.githubusercontent.com/80161486/117284277-f2e62b80-ae66-11eb-8c77-bbf2c2290cdd.png)
-![roznedozera4](https://user-images.githubusercontent.com/80161486/117284281-f4175880-ae66-11eb-8a88-9f88b1dab576.png)
+
+![zerodorozne4](https://user-images.githubusercontent.com/80161486/117284277-f2e62b80-ae66-11eb-8c77-bbf2c2290cdd.png)![roznedozera4](https://user-images.githubusercontent.com/80161486/117284281-f4175880-ae66-11eb-8a88-9f88b1dab576.png)
 ![przbiegstawuT3](https://user-images.githubusercontent.com/80161486/117284283-f4afef00-ae66-11eb-9d29-790e6f04260a.png)
 ![trapez predkosci](https://user-images.githubusercontent.com/80161486/117284285-f4afef00-ae66-11eb-92db-f1e693c0194b.png)
 ![trapezpredkoscidodatni](https://user-images.githubusercontent.com/80161486/117284287-f5488580-ae66-11eb-8aa3-2f6f8dc2c435.png)
