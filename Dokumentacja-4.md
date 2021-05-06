@@ -8,7 +8,10 @@ Autorzy: Maciej Święch, Piotr Szmurło 06.05.2021
 Celem projektu była interpolacja ruchu robota na podstawie zadanych położeń stawów (część 1) oraz na podstawie zadanej pozycji w przestrzeni kartezjańskiej (część 2).
 
 **Instrukcja**
-
+**Część pierwsza**
+Program uruchamiamy przy pomocy komendy ros2 launch zadanie4 jint.launch.py. Włączamy tym samym plik launch, którym uruchamiane są wszystkie węzły części pierwszej oraz rviz.
+**Część druga**
+Program uruchamiamy przy pomocy komendy ros2 launch zadanie4 oint.launch.py. Włączamy tym samym plik launch, którym uruchamiane są wszytskie węzły części pierwszej oraz rviz.
 
 **Struktura projektu**
   
@@ -16,18 +19,33 @@ Celem projektu była interpolacja ruchu robota na podstawie zadanych położeń 
 **Część pierwsza:**
 Struktura programu składa się z węzła jcmd oraz wezła jint, które komunikują się w strukturze klient - serwer. Struktura przesyłanych informacji jest następująca:
 
-*float64 position_joint1
+float64 position_joint1
 float64 position_joint2
 float64 position_joint3
 float64 interpolation_time
 string method
 ---
 string server_feedback
-*
+
 Klient wysyła do serwera zadane współrzędne pozycji końcowej końcówki, czas oraz metodę interpolacji. W odpowiedzi na rozkaz, serwer jint interpoluje ruch końcówki manipulatora i publikuje jej położenie na temacie. Po zakończonej interpolacji serwer wysyła wiadomość do klienta informującą o zakończeniu działania.
+
+Struktura przesyłanej od klienta wiadomości zdefiniowana jest w pliku Interpolation.srv. Znajduje się on w oddzielnym pakiecie - `zadanie4_interface` w folderze srv.
 
 **Interpolacja liniowa**
 Zgodnie z poleceniem, w wersji podstawowej stosowaliśmy interpolację liniową. Przebieg prędkości końcówki robota był stały na całej długości trwania ruchu.
+
+**Wzory na intepolację liniową**
+
+`joint_1_state = start_joint_states[0] + (request.position_joint1 - start_joint_states[0])/steps*step`
+`joint_2_state = start_joint_states[1] + (request.position_joint2 - start_joint_states[1])/steps*step`
+`joint_3_state = start_joint_states[2] + (request.position_joint3 - start_joint_states[2])/steps*step`
+
+Gdzie:
+request.position_joint -> pozycja końcowa jointa zadana przez klienta
+start_joint_states -> pozycja startowa jointa
+steps -> liczba kroków do wykonania w czasie ruchu końcówki
+step -> aktualny krok
+
 **Interpolacja trapezowa**
 W wersji rozszerzonej stosowaliśmy interpolację trapezową. W wyniku przeprowadzonych testów wybraliśmy następujące parametry przebiegu prędkości końcówki.
 1. Czas w którym prędkości końcówki rośnie liniowo: od początku do 0.2 czasu trwania ruchu.
@@ -40,7 +58,7 @@ Dla takich czasów narastania i opadania udało się uzyskać gładkie przebiegi
 
 Struktura programu składa się z węzła ocmd oraz wezła oint, które komunikują się w strukturze klient - serwer. Struktura przesyłanych informacji jest następująca:
 
-`float64 x_goal
+float64 x_goal
 float64 y_goal
 float64 z_goal
 float64 roll_goal
@@ -51,8 +69,10 @@ string method
 string version
 ---
 string server_feedback
-`
+
 Klient wysyła do serwera zadane współrzędne pozycji oraz orientacji końcowej końcówki, czas oraz metodę interpolacji oraz wersję zadania (podstawową/rozszerzoną). W odpowiedzi na rozkaz, serwer jint interpoluje ruch układu i publikuje jej położenie na temacie. Po zakończonej interpolacji serwer wysyła wiadomość do klienta informującą o zakończeniu działania.
+
+Struktura przesyłanej od klienta wiadomości zdefiniowana jest w pliku OpInterpolation.srv. Znajduje się on w oddzielnym pakiecie - `zadanie4_interface` w folderze srv.
 
 **Interpolacja liniowa**
 Zgodnie z poleceniem, w wersji podstawowej stosowaliśmy interpolację liniową. Przebieg prędkości końcówki robota był stały na całej długości trwania ruchu.
@@ -63,6 +83,8 @@ W wersji rozszerzonej stosowaliśmy interpolację trapezową. W wyniku przeprowa
 3. Czas w którym prędkości końcówki maleje liniowo: od 0.8 czasu trwania ruchu do końca.
 
 Dla takich czasów narastania i opadania udało się uzyskać gładkie przebiegi położenie końcówki od czasu. Dzięki zastosowaniu interpolacji trapezowej ruch manipulatora jest zdecydowanie płynniejszy niż w przypadku interpolacji liniowej.
+
+Wzory na interpolację dla układu są analogiczne do wzorów dla końcówki robota.
 
 
 **Testy**
