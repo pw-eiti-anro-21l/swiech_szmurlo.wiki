@@ -32,3 +32,15 @@ Węzeł rozwiązywał PZK korzystając z biblioteki KDL. Węzeł przy uruchomien
 
 Na powyższym rysunku widać, że pozycje końcówki robota wyznaczone przez węzły kdl_dkin i nonkdl_dkin pokrywają się z położeniem końcówki oryginalnego modelu robota. Zgodna jest także orientacja wszystkich układów.
 W celu rozróżnienia poszczególnych układów nadaliśmy różne grubości i długości wektorom osi układów. Wektory o największych średnicach odpowiadają układowi wyznaczonemu przez węzeł nonkdl_dkin, wektory o mniejszych średnicach odpowiadają układowi wyznaczonemu przez węzeł kdl_dkin, zaś wektory o najmniejszych średnicach odpowiadają układowi związanemu z oryginalnym modelem robota.
+
+Przebiegi wartości współrzędnych końcówki uzyskanych za pomocą obu metod przy zmianie położenia stawów:
+
+![przebieg xyz](https://user-images.githubusercontent.com/80161486/117336679-c51bd980-ae9c-11eb-97f2-24f39c77068d.png)
+
+Na powyższym wykresie wyraźnie widać, iż obie metody prowadzą do tych samych współrzędnych końcówki.
+
+Przebieg zmiany położenia stawów:
+
+![joint_States](https://user-images.githubusercontent.com/80161486/117336940-1035ec80-ae9d-11eb-98e2-5e13a4bd8f95.png)
+
+
