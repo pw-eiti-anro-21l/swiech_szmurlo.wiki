@@ -19,8 +19,13 @@ Program uruchamiamy przy pomocy komend: `ros2 launch zadanie4 zadanie4_axis.laun
 
 **Struktura projektu**
 
-![rqtzad4](https://user-images.githubusercontent.com/80161486/117352733-9e1ad300-aeaf-11eb-83ae-535b8d7ad5b5.png)
+Część 1:
 
+![zad4jingrraph](https://user-images.githubusercontent.com/80161486/117353414-5f394d00-aeb0-11eb-87c8-c3d8ec30b83b.png)
+
+Część 2:
+
+![rqtzad4](https://user-images.githubusercontent.com/80161486/117352733-9e1ad300-aeaf-11eb-83ae-535b8d7ad5b5.png)
 
   
 **Działanie programu**
