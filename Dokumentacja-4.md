@@ -25,7 +25,7 @@ Wykresy rqt_graph węzłów i połączeń.
 
 ![zad4jingrraph](https://user-images.githubusercontent.com/80161486/117353414-5f394d00-aeb0-11eb-87c8-c3d8ec30b83b.png)
 
-Część 2:
+**Część druga**
 
 ![rqtzad4](https://user-images.githubusercontent.com/80161486/117352733-9e1ad300-aeaf-11eb-83ae-535b8d7ad5b5.png)
 
