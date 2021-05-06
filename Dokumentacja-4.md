@@ -22,12 +22,19 @@ Program uruchamiamy przy pomocy komendy ros2 launch zadanie4 oint.launch.py. Wł
 Struktura programu składa się z węzła jcmd oraz wezła jint, które komunikują się w strukturze klient - serwer. Struktura przesyłanych informacji jest następująca:
 
 `float64 position_joint1`
+
 `float64 position_joint2`
+
 `float64 position_joint3`
+
 `float64 interpolation_time`
+
 `string method`
+
 `---`
+
 `string server_feedback`
+
 
 Klient wysyła do serwera zadane współrzędne pozycji końcowej końcówki, czas oraz metodę interpolacji. W odpowiedzi na rozkaz, serwer jint interpoluje ruch końcówki manipulatora i publikuje jej położenie na temacie. Po zakończonej interpolacji serwer wysyła wiadomość do klienta informującą o zakończeniu działania.
 
