@@ -11,11 +11,11 @@ Celem projektu była interpolacja ruchu robota na podstawie zadanych położeń 
 
 **Część pierwsza**
 
-Program uruchamiamy przy pomocy komendy ros2 launch zadanie4 jint.launch.py. Włączamy tym samym plik launch, którym uruchamiane są wszystkie węzły części pierwszej oraz rviz.
+Program uruchamiamy przy pomocy komend: `ros2 launch zadanie4 zadanie4.launch.py` i `ros2 launch zadanie4 jint.launch.py`. Włączamy tym samym plik launch, którym uruchamiane są wszystkie węzły części pierwszej oraz rviz.
 
 **Część druga**
 
-Program uruchamiamy przy pomocy komendy ros2 launch zadanie4 oint.launch.py. Włączamy tym samym plik launch, którym uruchamiane są wszytskie węzły części pierwszej oraz rviz.
+Program uruchamiamy przy pomocy komend: `ros2 launch zadanie4 zadanie4_axis.launch.py` `ros2 launch zadanie4 oint.launch.py`. Włączamy tym samym plik launch, którym uruchamiane są wszytskie węzły części pierwszej oraz rviz.
 
 **Struktura projektu**
 
