@@ -14,18 +14,20 @@ Program uruchamiamy przy pomocy komendy ros2 launch zadanie4 jint.launch.py. Wł
 Program uruchamiamy przy pomocy komendy ros2 launch zadanie4 oint.launch.py. Włączamy tym samym plik launch, którym uruchamiane są wszytskie węzły części pierwszej oraz rviz.
 
 **Struktura projektu**
+
+
   
 **Działanie programu**
 **Część pierwsza:**
 Struktura programu składa się z węzła jcmd oraz wezła jint, które komunikują się w strukturze klient - serwer. Struktura przesyłanych informacji jest następująca:
 
-float64 position_joint1
-float64 position_joint2
-float64 position_joint3
-float64 interpolation_time
-string method
----
-string server_feedback
+`float64 position_joint1`
+`float64 position_joint2`
+`float64 position_joint3`
+`float64 interpolation_time`
+`string method`
+`---`
+`string server_feedback`
 
 Klient wysyła do serwera zadane współrzędne pozycji końcowej końcówki, czas oraz metodę interpolacji. W odpowiedzi na rozkaz, serwer jint interpoluje ruch końcówki manipulatora i publikuje jej położenie na temacie. Po zakończonej interpolacji serwer wysyła wiadomość do klienta informującą o zakończeniu działania.
 
@@ -34,7 +36,7 @@ Struktura przesyłanej od klienta wiadomości zdefiniowana jest w pliku Interpol
 **Interpolacja liniowa**
 Zgodnie z poleceniem, w wersji podstawowej stosowaliśmy interpolację liniową. Przebieg prędkości końcówki robota był stały na całej długości trwania ruchu.
 
-**Wzory na intepolację liniową**
+**Wzory na interpolację liniową**
 
 `joint_1_state = start_joint_states[0] + (request.position_joint1 - start_joint_states[0])/steps*step`
 `joint_2_state = start_joint_states[1] + (request.position_joint2 - start_joint_states[1])/steps*step`
@@ -58,17 +60,17 @@ Dla takich czasów narastania i opadania udało się uzyskać gładkie przebiegi
 
 Struktura programu składa się z węzła ocmd oraz wezła oint, które komunikują się w strukturze klient - serwer. Struktura przesyłanych informacji jest następująca:
 
-float64 x_goal
-float64 y_goal
-float64 z_goal
-float64 roll_goal
-float64 pitch_goal
-float64 yaw_goal
-float64 interpolation_time
-string method
-string version
----
-string server_feedback
+`float64 x_goal`
+`float64 y_goal`
+`float64 z_goal`
+`float64 roll_goal`
+`float64 pitch_goal`
+`float64 yaw_goal`
+`float64 interpolation_time`
+`string method`
+`string version`
+`---`
+`string server_feedback`
 
 Klient wysyła do serwera zadane współrzędne pozycji oraz orientacji końcowej końcówki, czas oraz metodę interpolacji oraz wersję zadania (podstawową/rozszerzoną). W odpowiedzi na rozkaz, serwer jint interpoluje ruch układu i publikuje jej położenie na temacie. Po zakończonej interpolacji serwer wysyła wiadomość do klienta informującą o zakończeniu działania.
 
