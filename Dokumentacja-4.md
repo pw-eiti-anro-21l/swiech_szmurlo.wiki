@@ -16,9 +16,12 @@ Program uruchamiamy przy pomocy komend: `ros2 launch zadanie4 zadanie4.launch.py
 **Część druga**
 
 Program uruchamiamy przy pomocy komend: `ros2 launch zadanie4 zadanie4_axis.launch.py` `ros2 launch zadanie4 oint.launch.py`. Włączamy tym samym plik launch, którym uruchamiany jest węzeł oint oraz rviz bez modelu robota, robot_state_publisher oraz joint_state_publisher. Następnie komendą ros2 run zadanie4 ocmd uruchamiamy węzeł klienta, który wysyła żądania do serwera oint.
+
 **Struktura projektu**
 
-Część 1:
+Wykresy rqt_graph węzłów i połączeń.
+
+**Część pierwsza**
 
 ![zad4jingrraph](https://user-images.githubusercontent.com/80161486/117353414-5f394d00-aeb0-11eb-87c8-c3d8ec30b83b.png)
 
