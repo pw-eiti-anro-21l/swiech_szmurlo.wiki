@@ -68,16 +68,27 @@ Dla takich czasów narastania i opadania udało się uzyskać gładkie przebiegi
 Struktura programu składa się z węzła ocmd oraz wezła oint, które komunikują się w strukturze klient - serwer. Struktura przesyłanych informacji jest następująca:
 
 `float64 x_goal`
+
 `float64 y_goal`
+
 `float64 z_goal`
+
 `float64 roll_goal`
+
 `float64 pitch_goal`
+
 `float64 yaw_goal`
+
 `float64 interpolation_time`
+
 `string method`
+
 `string version`
+
 `---`
+
 `string server_feedback`
+
 
 Klient wysyła do serwera zadane współrzędne pozycji oraz orientacji końcowej końcówki, czas oraz metodę interpolacji oraz wersję zadania (podstawową/rozszerzoną). W odpowiedzi na rozkaz, serwer jint interpoluje ruch układu i publikuje jej położenie na temacie. Po zakończonej interpolacji serwer wysyła wiadomość do klienta informującą o zakończeniu działania.
 
