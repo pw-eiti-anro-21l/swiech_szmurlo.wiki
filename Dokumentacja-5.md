@@ -6,6 +6,10 @@ Celem zadania było rozwiązanie rozszerzenie dotychczas stworzonego projektu o 
 ## Wyznaczenie kinematyki odwrotnej:
 Kinematykę odwrotną należało rozwiązać bez wykorzystania gotowych algorytmów KDL. Skorzystaliśmy z metody graficznej, rysując manipulator kartezjański z trzech różnych stron i na tej podstawie wyznaczając zależności pomiędzy przesunięciami w poszczególnych stawach a położeniem końcówki robota. Wyznaczone zależności:
 
+1. Położenie jointa 1 -> pozycja zadana z - długość linka 1 - długość bazy
+2. Położenie jointa 1 -> - długość linka 2 - pozycja zadana y
+3. Położenie jointa 1 -> pozycja zadana x - długość linka 3 - długość narzędzia
+
 W węźle IKIN, rozwiązującym kinematykę odwrotną manipulatora oraz w węźle OINT, zadającym pożądaną pozycję końcówki wykorzystaliśmy parametry długości linków, bazy oraz narzędzia, zdefiniowane w pliku params_server.json.
 
 ## Wyznaczenie trajektorii:
