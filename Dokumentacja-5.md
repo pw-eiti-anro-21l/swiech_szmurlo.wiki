@@ -12,6 +12,8 @@ Kinematykę odwrotną należało rozwiązać bez wykorzystania gotowych algorytm
 
 W węźle IKIN, rozwiązującym kinematykę odwrotną manipulatora oraz w węźle OINT, zadającym pożądaną pozycję końcówki wykorzystaliśmy parametry długości linków, bazy oraz narzędzia, zdefiniowane w pliku params_server.json.
 
+Jeśli wyznaczenie położenia jointów nie jest możliwe, węzeł _IKIN_ nie publikuje pozycji oraz zwraca informację o błędzie.
+
 ## Wyznaczenie trajektorii:
 Zgodnie z poleceniem, w celu sprawdzenie poprawności działania algorytmu wyznaczającego kinematykę odwrotną manipulatora, należało wysłać szereg pozycji, w których końcówka miała się ustawić.
 W tym celu, w węźle oint utworzyliśmy funkcje:
@@ -42,3 +44,6 @@ W węźle oint wyznaczana jest trajektoria o kształcie zdefiniowanym w _method_
 W pakiecie zadanie5 zdefiniowaliśmy pliki launch: _oint.launch.py_, _zadanie5.launch.py_.
 W pliku _oint.launch.py_ uruchamiamy węzły OINT oraz IKIN.
 W pliku _zadanie5.launch.py_ uruchamiamy rviz, robot_state_publisher oraz joint_state_publisher.
+
+## Wykresy
+Wykresy położenia końcówki i położenia zadanego pokrywają się, co świadczy poprawności działania algorytmu wyznaczającego kinematykę odwrotną.
