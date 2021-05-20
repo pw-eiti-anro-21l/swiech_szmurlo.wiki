@@ -46,18 +46,26 @@ W pliku _oint.launch.py_ uruchamiamy węzły OINT oraz IKIN.
 W pliku _zadanie5.launch.py_ uruchamiamy rviz, robot_state_publisher oraz joint_state_publisher.
 
 ## Przebiegi trajektorii
+
 **Przebieg trajektorii prostokątnej**
+
 ![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/188108619_1461859207513543_2874492519537400150_n.png)
 **Przebieg trajektorii eliptycznej**
+
 ![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/188985623_503076587495726_7352707755427860373_n.png)
 
 ## Wykresy
+
 Wykresy położenia końcówki i położenia zadanego pokrywają się, co świadczy poprawności działania algorytmu wyznaczającego kinematykę odwrotną.
 
 **Wykresy dla trajektorii prostokątnej**
+
 ![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/kwadrat_polozenie_koncowy.png)
 **Wykresy dla trajektorii eliptycznej**
+
 ![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/elipsa.png)
 **Wykres przybliżony**
+
 Poniższy fragment wykresu pokazuje, że pozycje realne oraz zadane położenia końcówki istotnie, różnią się, jednak są to rozbieżności bardzo niewielkie.
+
 ![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/kwadrat_przyblizony.png)
