@@ -38,12 +38,26 @@ _string server_feedback_
 W węźle oint wyznaczana jest trajektoria o kształcie zdefiniowanym w _method_ (prostokąt lub elipa) o bokach/mimośrodach _a/b_. Czas interpolacji zdefiniowany jest jako _interpolation_time_. Podczas wykonywania kolejnych kroków interpolacji, węzeł _OINT_ publikuje na temacie _pose_ikin_ położenie końcówki robota (typu _/PoseStamped_). Węzeł _IKIN_ subskrybuje wiadomości na tym węźle, i dla kolejnych zadanych położeń końcówki robota, wyznacza kinematykę odwrotną. Wyliczone położenia stawów są następnie publikowane na temacie _/joint_interpolate_ (wiadomość typu _JointState_) i subskrybowane przez węzeł _joint_state_publisher_.
 
 ## Węzły i zależności pomiędzy nimi:
-![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/screen_rgt_graph.png)
+![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/screen_rgt_graph.png)
 
 ## Pliki launch
 W pakiecie zadanie5 zdefiniowaliśmy pliki launch: _oint.launch.py_, _zadanie5.launch.py_.
 W pliku _oint.launch.py_ uruchamiamy węzły OINT oraz IKIN.
 W pliku _zadanie5.launch.py_ uruchamiamy rviz, robot_state_publisher oraz joint_state_publisher.
 
+## Przebiegi trajektorii
+**Przebieg trajektorii prostokątnej**
+![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/188108619_1461859207513543_2874492519537400150_n.png)
+**Przebieg trajektorii eliptycznej**
+![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/188985623_503076587495726_7352707755427860373_n.png)
+
 ## Wykresy
 Wykresy położenia końcówki i położenia zadanego pokrywają się, co świadczy poprawności działania algorytmu wyznaczającego kinematykę odwrotną.
+
+**Wykresy dla trajektorii prostokątnej**
+![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/kwadrat_polozenie_koncowy.png)
+**Wykresy dla trajektorii eliptycznej**
+![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/elipsa.png)
+**Wykres przybliżony**
+Poniższy fragment wykresu pokazuje, że pozycje realne oraz zadane położenia końcówki istotnie, różnią się, jednak są to rozbieżności bardzo niewielkie.
+![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/kwadrat_przyblizony.png)
