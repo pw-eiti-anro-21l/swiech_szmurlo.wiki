@@ -61,9 +61,9 @@ W pliku _zadanie5.launch.py_ uruchamiamy rviz, robot_state_publisher oraz joint_
 
 Legenda:
 
-- - - -  -> wykres realnego położenia końcówki wyznaczonego przez algorytm KDL
+_ _ _ _ _  -> wykres realnego położenia końcówki wyznaczonego przez algorytm KDL
 
--------  -> wykres zadanego położenia końcówki
+_________  -> wykres zadanego położenia końcówki
 
 Wykresy położenia końcówki i położenia zadanego pokrywają się, co świadczy poprawności działania algorytmu wyznaczającego kinematykę odwrotną.
 
