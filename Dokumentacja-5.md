@@ -61,9 +61,11 @@ Wykresy położenia końcówki i położenia zadanego pokrywają się, co świa
 **Wykresy dla trajektorii prostokątnej**
 
 ![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/kwadrat_polozenie_koncowy.png)
+
 **Wykresy dla trajektorii eliptycznej**
 
 ![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/elipsa.png)
+
 **Wykres przybliżony**
 
 Poniższy fragment wykresu pokazuje, że pozycje realne oraz zadane położenia końcówki istotnie, różnią się, jednak są to rozbieżności bardzo niewielkie.
