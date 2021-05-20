@@ -50,6 +50,7 @@ W pliku _zadanie5.launch.py_ uruchamiamy rviz, robot_state_publisher oraz joint_
 **Przebieg trajektorii prostokątnej**
 
 ![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/188108619_1461859207513543_2874492519537400150_n.png)
+
 **Przebieg trajektorii eliptycznej**
 
 ![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/188985623_503076587495726_7352707755427860373_n.png)
