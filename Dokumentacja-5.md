@@ -47,6 +47,8 @@ W pliku _zadanie5.launch.py_ uruchamiamy rviz, robot_state_publisher oraz joint_
 
 ## Przebiegi trajektorii
 
+Ślad niebieski, cienki oznacza rzeczywiste położenie końcówki; ślad przezroczysty, biały to interpolowana trajektoria.
+
 **Przebieg trajektorii prostokątnej**
 
 ![](https://github.com/pw-eiti-anro-21l/swiech_szmurlo/blob/main/zadanie5/screenshots/188108619_1461859207513543_2874492519537400150_n.png)
